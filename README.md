@@ -62,3 +62,4 @@ Adopt one habit from day one: after clearing a preset, immediately set the filte
 Cherry Audio Octave Cat is a trademark of Cherry Audio. This page is an independent write-up and is not affiliated with or endorsed by the vendor. Product behavior and availability may change with future releases.
 
 <!-- m:24e72af49e -->
+
